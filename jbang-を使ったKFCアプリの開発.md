@@ -5,7 +5,7 @@
 ソースコードの先頭部に次のコメントを入れてください。
 
 ```java
-//JAVA 8
+//JAVA 8+
 //COMPILE_OPTIONS -encoding UTF-8
 //REPOS central,https://pkgs.dev.azure.com/iwaowatanabe/kt-learning/_packaging/OldVM/maven/v1
 //DEPS jp.kyasu:kfc:1.2.0
