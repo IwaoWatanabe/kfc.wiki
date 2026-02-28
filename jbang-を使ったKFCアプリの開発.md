@@ -35,7 +35,7 @@ jbang https://gist.github.com/IwaoWatanabe/5df370bd1e28b7d6fe0ab44213c5d26a
 初回操作時には、このURLを信用するか確認してきます。1回だけ信用する、２回目以後も信頼する、キャンセルするのいずれかを選択します。
 ２回目以後も信頼するとすれば、以後はこの確認は行われません。
 
-また、次のように alias を定義すると、URLのタイプの代わりに別名の指示（この場合は kedit) のタイプでよくなります。
+また、次のように alias を定義すると、URLのタイプの代わりに別名の指示（この場合は kedit) でよくなります。
 
 ```bash
 jbang alias add --name kedit https://gist.github.com/IwaoWatanabe/5df370bd1e28b7d6fe0ab44213c5d26a
